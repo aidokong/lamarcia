@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive-Football-Website</title>
+    <!-- Font Awesome CDN -->
+    <script src="https://kit.fontawesome.com/bca53341f0.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="CSS/styles.css">
+    <link rel="stylesheet" href="CSS/small-device-responsive.css">
+    <link rel="stylesheet" href="CSS/medium-device-responsive.css">
+</head>
+
+<body>
+    <header id="header">
+        <nav class="navbar">
+            <button class="hamburgar" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation">
+                <i class="fa-solid fa-bars" aria-hidden="true"></i>
+            </button>
+            <div class="left-items" id="primary-navigation">
+                <ul>
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#Player">Players</a></li>
+                    <li><a href="#fixtures">Upcoming Matches</a></li>
+                    <li><a href="#fixtures">About Us</a></li>
+                    <li><a href="#footer">Contact</a></li>
+                </ul>
+            </div>
+            <div class="right-items">
+                <!-- <button><i class="fa-solid fa-right-to-bracket"></i> Login</button> -->
+            </div>
+        </nav>
+        <div class="banner-container">
+            <div class="banner-content">
+                <h1 class="banner-title">Lamarcia  <br> Football Club <br> New Nyanya</h1>
+                <a class="btn training-clips-link" href="#highlight">Our Training Clips <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+            <div class="banner-img" aria-label="Football image carousel">
+                <div class="banner-slides">
+                    <img class="banner-slide is-active" src="images/banner.png" alt="Footballer kicking a ball">
+                    <img class="banner-slide" src="rating/group-1.JPG" alt="Argentina competing in an international match" aria-hidden="true">
+                    <img class="banner-slide" src="rating/group-2.JPG" alt="Romelu Lukaku player profile card" aria-hidden="true">
+                    <img class="banner-slide" src="rating/group-3.JPG" alt="Football player portrait" aria-hidden="true">
+                    <!-- <img class="banner-slide" src="images/players/player-2.png" alt="Football player portrait" aria-hidden="true"> -->
+                </div>
+                <button class="carousel-control carousel-previous" type="button" aria-label="Previous slide"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+                <button class="carousel-control carousel-next" type="button" aria-label="Next slide"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
+                <div class="carousel-dots" aria-label="Choose a slide">
+                    <button class="carousel-dot is-active" type="button" aria-label="Show slide 1" aria-pressed="true"></button>
+                    <button class="carousel-dot" type="button" aria-label="Show slide 2" aria-pressed="false"></button>
+                    <button class="carousel-dot" type="button" aria-label="Show slide 3" aria-pressed="false"></button>
+                    <button class="carousel-dot" type="button" aria-label="Show slide 4" aria-pressed="false"></button>
+                    <button class="carousel-dot" type="button" aria-label="Show slide 5" aria-pressed="false"></button>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <!-- Player Section -->
+        <section id="Player">
+            <div class="player-search">
+                <label for="player-search-input">Search players</label>
+                <div class="search-control">
+                    <input id="player-search-input" type="search" placeholder="Enter a player's name" autocomplete="off">
+                    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                </div>
+                <p class="search-status" role="status" aria-live="polite"></p>
+            </div>
+            <div class="player-container">
+                <div class="player-card">
+                    <img src="rating/opila.jpeg" alt="Opila">
+                    <h2 class="player-name">Oboh Opila Jr.</h2>
+                    <p class="player-description"> Oboh Opila Jr. is a Versital and skillfull winger full of skills.He is celebrated for his
+                        dribbling, vision, and goal-scoring genius</p>
+                </div>
+                <div class="player-card">
+                    <img src="rating/denis.jpeg" alt="Denis">
+                    <h2 class="player-name">Denis</h2>
+                    <p class="player-description">Denis is known for his dribbling skills, long range shot. A footballer known for his incredible
+                        dribbling skills and shot Power</p>
+                </div>
+              
+               
+                <div class="player-card">
+                    <img src="rating/Ajiga.jpeg" alt="Ajiga">
+                    <h2 class="player-name">Ajiga</h2>
+                    <p class="player-description">Ajiga is a pacy and versatile  footballer renowned for his Marking skills and Positioning</p>
+                </div>
+                <div class="player-card">
+                    <img src="rating/daniel.jpeg" alt="Daniel">
+                    <h2 class="player-name">Daniel</h2>
+                    <p class="player-description">Daniel is a defensive mild Fielder known for his strong Defensive work ethics.
+                    </p>
+                </div>
+                <!-- <div class="player-card">
+                    <img src="player_one_profile.png" alt="Romelu Lukaku player profile card">
+                    <h2 class="player-name">Di Maria</h2>
+                    <p class="player-description">Ángel Di María is an Argentine footballer known for his speed,
+                        dribbling, and versatile playmaking abilities
+                    </p>
+                </div> -->
+                <!-- <div class="player-card">
+                    <img src="player_one_profile.png" alt="Romelu Lukaku player profile card">
+                    <h2 class="player-name">Mohamed Salah</h2>
+                    <p class="player-description">Mohamed Salah is an Egyptian footballer known for his speed,
+                        dribbling, and consistent goal-scoring ability
+                    </p>
+                </div> -->
+             
+                
+                
+            </div>
+
+        </section>
+
+        <section id="fixtures" class="fixtures-section" aria-labelledby="fixtures-title">
+            <h2 id="fixtures-title" class="section-title">Next Match</h2>
+            <article class="next-match">
+                <p class="match-label">Friendlies</p>
+                <div class="match-teams"><span>lamarcia</span><strong>VS</strong><span>Young Chelsea FC</span></div>
+                <p class="match-time">30 November 2026 <span>•</span> Young Chelsea Field</p>
+            </article>
+            <h2 class="section-title upcoming-title">Upcoming Matches</h2>
+            <div class="upcoming-matches">
+                <article class="upcoming-match"><span>Lamarcia</span><strong>VS</strong><span>Young Chelsea FC</span><time datetime="2026-07-06">6 November 2026</time></article>
+                <!-- <article class="upcoming-match"><span>Colombia</span><strong>VS</strong><span>Peru</span><time datetime="2026-07-09">9 November 2026</time></article>
+                <article class="upcoming-match"><span>Argentina</span><strong>VS</strong><span>lamarcia</span><time datetime="2026-07-10">10 November 2026</time></article> -->
+            </div>
+            <h2 class="section-title past-title">Past Matches</h2>
+            <div class="past-matches">
+                <article class="past-match"><span>Young Chalesea</span><strong>3 - 1</strong><span> lamarcia</span><time datetime="2026-06-13">29th November 2026</time></article>
+                <article class="past-match"><span>lamarcia</span><strong>2 - 1</strong><span>Success FC</span><time datetime="2026-06-17">17 June 2026</time></article>
+                <article class="past-match"><span>City Ballers</span><strong>0 - 0</strong><span>lamarcia</span><time datetime="2026-06-18">22 November 2026</time></article>
+            </div>
+        </section>
+
+        <!-- Highlight Section -->
+        <section id="highlight">
+            <div class="highlight-container">
+                <div class="highlight-content">
+                    <h1 class="highlight-title">Training Clips
+                        Lamarcia FC 2026</h1>
+                    <p class="highlight-description">Short training sessions and drills from our team's practice sessions</p>
+                    <button class="btn video-modal-trigger" type="button">Watch training clip <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+
+                </div>
+                <div class="highlight-img">
+                    <button class="video-preview video-modal-trigger" type="button" aria-label="Play Lamarcia FC training clip">
+                        <img src="video/video1-thumbnail.jpg" alt="Lamarcia FC players training on the football field">
+                        <span class="video-play-icon" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+                    </button>
+                    <div class="highlight-social">
+                        <p>Watch more on</p>
+                        <div class="highlight-social-links">
+                            <a href="https://www.tiktok.com/search?q=Lamarcia%20FC" target="_blank" rel="noopener noreferrer" aria-label="Search Lamarcia FC on TikTok">
+                                <i class="fa-brands fa-tiktok" aria-hidden="true"></i><span>TikTok</span>
+                            </a>
+                            <a href="https://www.instagram.com/explore/search/keyword/?q=Lamarcia%20FC" target="_blank" rel="noopener noreferrer" aria-label="Search Lamarcia FC on Instagram">
+                                <i class="fa-brands fa-instagram" aria-hidden="true"></i><span>Instagram</span>
+                            </a>
+                            <a href="https://www.youtube.com/results?search_query=Lamarcia+FC" target="_blank" rel="noopener noreferrer" aria-label="Search Lamarcia FC on YouTube">
+                                <i class="fa-brands fa-youtube" aria-hidden="true"></i><span>YouTube</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <div class="footer-items">
+            <div class="footer-img">
+                <img src="images/Logo.png" alt="">
+            </div>
+            <div class="footer-links">
+                <a href=""><img src="images/Social Icons/Instagram.png" alt=""></a>
+                <a href=""><img src="images/Social Icons/Dribbble.png" alt=""></a>
+                <a href=""><img src="images/Social Icons/Twitter.png" alt=""></a>
+                <a href=""><img src="images/Social Icons/Youtube.png" alt=""></a>
+            </div>
+            <div>
+                <p class="copyright">Copyright © 2026 Lamarcia Football Club</p>
+            </div>
+        </div>
+    </footer>
+    <dialog class="next-match-dialog" id="next-match-dialog" aria-labelledby="next-match-dialog-title" aria-describedby="next-match-dialog-description">
+        <div class="dialog-header">
+            <p class="match-label">Next Match</p>
+            <button class="dialog-close" type="button" aria-label="Close next match dialog"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+        </div>
+        <h2 id="next-match-dialog-title">Lamarcia Vs Young Chelsea</h2>
+        <p id="next-match-dialog-description">New Nyanya, Karu</p>
+        <p class="dialog-match-time">30 November 2026 <span>•</span> Young Chalesea Field</p>
+    </dialog>
+    <dialog class="video-dialog" id="training-video-dialog" aria-labelledby="training-video-title">
+        <div class="video-dialog-header">
+            <h2 id="training-video-title">Lamarcia FC Training Clips</h2>
+            <div class="video-dialog-actions">
+                <button class="video-audio-toggle" type="button" aria-label="Mute video audio" aria-pressed="false">
+                    <i class="fa-solid fa-volume-high" aria-hidden="true"></i><span>Sound on</span>
+                </button>
+                <button class="dialog-close video-dialog-close" type="button" aria-label="Close video"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+            </div>
+        </div>
+        <video class="training-video" controls playsinline preload="metadata" poster="video/video1-thumbnail.jpg">
+            <source src="video/video1.mp4" type="video/mp4">
+            Your browser does not support HTML video.
+        </video>
+        <div class="video-navigation" aria-label="Training clip navigation">
+            <button class="video-nav-button video-previous" type="button" aria-label="Play previous training clip">
+                <i class="fa-solid fa-chevron-left" aria-hidden="true"></i><span>Previous</span>
+            </button>
+            <p class="video-position" role="status" aria-live="polite">Video 1 of 3</p>
+            <button class="video-nav-button video-next" type="button" aria-label="Play next training clip">
+                <span>Next</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+            </button>
+        </div>
+    </dialog>
+    <script src="JS/main.js" defer></script>
+</body>
+
+</html>
